@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prank Crypto Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Prank Crypto Dashboard</h1>
+        <p>Wallet ID: <span id="wallet-id"></span></p>
+        <p>Balance: <span id="wallet-balance"></span></p>
+    </header>
+
+    <main>
+        <section class="send-prank">
+            <h2>Send Prank Crypto</h2>
+            <input type="text" id="recipient-id" placeholder="Recipient Wallet ID">
+            <input type="number" id="send-amount" placeholder="Amount">
+            <button id="send-prank-btn">Send</button>
+        </section>
+
+        <section class="transaction-history">
+            <h2>Transaction History</h2>
+            <ul id="transaction-list"></ul>
+        </section>
+
+        <div id="animation-container"></div>
+        <div id="notification-container"></div>
+
+        <section class="crypto-prices">
+            <h2>Top Cryptocurrencies (Live Prices)</h2>
+            <div id="crypto-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Prank Crypto Dashboard. All funds are for prank purposes only.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
